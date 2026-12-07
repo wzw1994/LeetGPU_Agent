@@ -1,2 +1,2 @@
 # LeetGPU_Agent
-a agent
+a agent for solving cuda kernel problem
